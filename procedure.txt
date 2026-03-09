@@ -1,0 +1,12 @@
+1. Open project in projects/major project 1
+2. Activate venv
+     cd venv/Scripts
+     ./activate
+      (venv) .....
+3. Run commands
+    Path : C:\projects\major project 1
+    Command 1 :
+          1. Train the model - Captures 20 photos of the face and trains the model
+               -> python proctoring_system/train_v3.py
+          2. Detect - Detects the face and the cell phone, and also detects the head pose whether forward, left, right, up.
+              -> python proctoring_system/detect.py

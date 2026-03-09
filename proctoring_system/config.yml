@@ -1,0 +1,11 @@
+path: C:\Users\naimi\AI based Exam Proct. Code Base\dataset
+train: images/val
+val: images/val
+
+# Classes
+# 'Laptop', 'Mobile phone'
+
+names:
+  0: Laptop
+  1: Mobile phone
+  
